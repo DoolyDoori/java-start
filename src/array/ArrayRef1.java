@@ -5,7 +5,7 @@ public class ArrayRef1 {
         int [] students; // Declare an array variables
         students = new int[5]; // Crate an array
 
-        // assign a value to an array elements
+        // Assign values to array elements
         students[0] = 90;
         students[1] = 80;
         students[2] = 70;
