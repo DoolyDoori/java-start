@@ -2,7 +2,7 @@ package array;
 
 public class ArrayRef1 {
     public static void main(String[] args) {
-        int [] students; // Declare the array variables
+        int [] students; // Declare an array variables
         students = new int[5]; // Crate an array
 
         // assign a value to an array elements
