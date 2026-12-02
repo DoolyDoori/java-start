@@ -3,7 +3,7 @@ package array;
 public class ArrayRef1 {
     public static void main(String[] args) {
         int [] students; // Declare an array variables
-        students = new int[5]; // Crate an array
+        students = new int[5]; // Create an array
 
         // Assign values to array elements
         students[0] = 90;
