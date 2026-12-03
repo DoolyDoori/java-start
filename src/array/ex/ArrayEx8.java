@@ -16,7 +16,7 @@ public class ArrayEx8 {
 
         // Guard clause
         if (studentCount <= 0 || subjectCount <= 0) {
-            System.out.println("Invalid input, Try again");
+            System.out.println("Student and subject counts nust be positive");
             return;
         }
 
@@ -25,7 +25,7 @@ public class ArrayEx8 {
 
         String[] subjects = new String[subjectCount];
 
-        for (int i = 0; i < subjects.length; i++) {
+        for (int i = 0; i < subjectCount; i++) {
             System.out.print("Enter the subject's name: ");
             subjects[i] = scanner.nextLine();
         }
@@ -42,6 +42,7 @@ public class ArrayEx8 {
 
         for (int i = 0; i < studentCount; i++) {
             int total = 0;
+
             for (int j = 0; j < subjectCount; j++) {
                 total += scores[i][j];
             }
