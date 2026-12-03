@@ -27,11 +27,11 @@ public class ArrayEx6 {
         int minNumber = numbers[0];
         int maxNumber = numbers[0];
 
-        for (int i = 0; i < numbers.length; i++) {
-            if (numbers[i] < minNumber) {
-                minNumber = numbers[i];
-            } else if (numbers[i] > maxNumber) {
-                maxNumber = numbers[i];
+        for (int number : numbers) {
+            if (number < minNumber) {
+                minNumber = number;
+            } else if (number > maxNumber) {
+                maxNumber = number;
             }
         }
 
