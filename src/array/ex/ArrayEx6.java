@@ -9,7 +9,7 @@ public class ArrayEx6 {
         System.out.print("Enter the size: ");
         int size = scanner.nextInt();
 
-        //Guard clause
+        // Guard clause
         if (size <= 0) {
             System.out.println("Array size must be positive");
             return;
@@ -19,7 +19,7 @@ public class ArrayEx6 {
 
 
         System.out.println("Enter " + size + " numbers");
-        for (int i = 0; i < size; i++) {
+        for (int i = 0; i < numbers.length; i++) {
             numbers[i] = scanner.nextInt();
         }
 
@@ -27,7 +27,7 @@ public class ArrayEx6 {
         int minNumber = numbers[0];
         int maxNumber = numbers[0];
 
-        for (int i = 0; i < size; i++) {
+        for (int i = 0; i < numbers.length; i++) {
             if (numbers[i] < minNumber) {
                 minNumber = numbers[i];
             } else if (numbers[i] > maxNumber) {
