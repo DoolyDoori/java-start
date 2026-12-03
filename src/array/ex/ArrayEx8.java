@@ -12,7 +12,7 @@ public class ArrayEx8 {
         System.out.print("Enter the number of subjects: ");
         int subjectCount = scanner.nextInt();
         scanner.nextLine();
-        System.out.println(" ");
+        System.out.println();
 
         // Guard clause
         if (studentCount <= 0 || subjectCount <= 0) {
@@ -29,12 +29,12 @@ public class ArrayEx8 {
             System.out.print("Enter the subject's name: ");
             subjects[i] = scanner.nextLine();
         }
-        System.out.println(" ");
+        System.out.println();
 
         for (int i = 0; i < studentCount; i++) {
             System.out.println("[Enter student " + (i + 1) + "'s scores]");
             for (int j = 0; j < subjects.length; j++) {
-                System.out.print(subjects[j] + "  score: ");
+                System.out.print(subjects[j] + " score: ");
                 scores[i][j] = scanner.nextInt();
             }
             System.out.println();
@@ -42,11 +42,11 @@ public class ArrayEx8 {
 
         for (int i = 0; i < studentCount; i++) {
             int total = 0;
-            for (int j = 0; j < subjects.length; j++) {
+            for (int j = 0; j < subjectCount; j++) {
                 total += scores[i][j];
             }
-            double average = (double) total / subjects.length;
-            System.out.println("Student " + (i + 1) + "'s total score:" + total + " average: " + average);
+            double average = (double) total / subjectCount;
+            System.out.println("Student " + (i + 1) + "'s total score: " + total + ", average: " + average);
         }
     }
 }
