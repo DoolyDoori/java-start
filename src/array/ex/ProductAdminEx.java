@@ -49,7 +49,6 @@ public class ProductAdminEx {
                 }
                 System.out.println(" \n ---- End of list ----\n");
 
-
             } else {
                 System.out.println("Invalid input");
             }
