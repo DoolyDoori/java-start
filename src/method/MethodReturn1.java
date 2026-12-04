@@ -9,6 +9,8 @@ public class MethodReturn1 {
     public static boolean odd (int i) {
         if (i % 2 == 1) {
             return true;
+        } else {
+            return false;
         }
-    } // Error: there is no return statement at false
+    }
 }
