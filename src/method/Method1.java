@@ -10,6 +10,8 @@ public class Method1 {
         int sum1 = a + b;
         System.out.println("Calculate result: " + sum1);
 
+        System.out.println("==============");
+
         //calculate 2
         int x = 10;
         int y = 20;
